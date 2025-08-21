@@ -1,0 +1,102 @@
+/* Allgemeines Layout */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Header mit großem Logo */
+header {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 30px 20px 10px;
+}
+
+.logo {
+    width: 250px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 2em;
+    color: #006666;
+}
+
+/* Leistungsbereich */
+.leistungen {
+    background-color: #e0f7fa;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.leistungen h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.leistungen ul {
+    list-style: none;
+    padding: 0;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.leistungen li {
+    margin: 15px 0;
+}
+
+/* Farbliche Leistungen */
+.rot {
+    color: red;
+}
+
+.gruen {
+    color: green;
+}
+
+.blau {
+    color: blue;
+}
+
+.schwarz {
+    color: black;
+}
+
+/* Kontaktbereich */
+.kontakt {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.kontakt .blau {
+    color: blue;
+}
+
+.kontakt a {
+    color: #006666;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.kontakt a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #004d4d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: underline;
+    margin: 0 10px;
+}
